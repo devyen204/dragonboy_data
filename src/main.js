@@ -1,3 +1,5 @@
+import './style.css';
+
 // State Management
 let state = {
   servers: [],
