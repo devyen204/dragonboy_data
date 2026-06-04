@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NRO Data Viewer - ElectroHeavenVN</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar">
+        <div class="brand">
+          <i class="fa-solid fa-dragon logo-icon"></i>
+          <span class="brand-text">NRO <span class="accent-text">Data</span></span>
+        </div>
+        
+        <nav class="nav-menu">
+          <a href="#items" class="nav-item active" data-tab="items">
+            <i class="fa-solid fa-gem nav-icon"></i>
+            <span>Vật Phẩm</span>
+          </a>
+          <a href="#mobs" class="nav-item" data-tab="mobs">
+            <i class="fa-solid fa-spider nav-icon"></i>
+            <span>Quái Vật</span>
+          </a>
+          <a href="#npcs" class="nav-item" data-tab="npcs">
+            <i class="fa-solid fa-user-tie nav-icon"></i>
+            <span>NPCs</span>
+          </a>
+          <a href="#maps" class="nav-item" data-tab="maps">
+            <i class="fa-solid fa-map-location-dot nav-icon"></i>
+            <span>Bản Đồ</span>
+          </a>
+          <a href="#classes" class="nav-item" data-tab="classes">
+            <i class="fa-solid fa-shield-halved nav-icon"></i>
+            <span>Lớp Nhân Vật</span>
+          </a>
+          <a href="#more" class="nav-item" data-tab="more">
+            <i class="fa-solid fa-ellipsis nav-icon"></i>
+            <span>Khác</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <span class="footer-text">Powered by Antigravity & ElectroHeavenVN</span>
+        </div>
+      </aside>
+
+      <!-- Main Layout -->
+      <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+          <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+          
+          <div class="server-selector-container">
+            <label for="server-select"><i class="fa-solid fa-server select-icon"></i> Máy chủ:</label>
+            <select id="server-select" class="server-select">
+              <option value="">Đang tải máy chủ...</option>
+            </select>
+          </div>
+
+          <div class="theme-info">
+            <span class="version-tag">Client v2.4.0</span>
+          </div>
+        </header>
+
+        <!-- Viewport Area -->
+        <section class="viewport">
+          <!-- Control Panel (Search, filters) -->
+          <div class="controls-panel">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass search-icon"></i>
+              <input type="text" id="search-input" placeholder="Tìm kiếm theo tên hoặc ID..." />
+            </div>
+            
+            <div class="filter-box" id="item-type-filter-container">
+              <select id="item-type-select" class="filter-select">
+                <option value="">Tất cả loại vật phẩm</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Loading Spinner -->
+          <div class="loading-container" id="loading-overlay">
+            <div class="spinner"></div>
+            <p class="loading-text">Đang tải dữ liệu máy chủ...</p>
+          </div>
+
+          <!-- Content Grid -->
+          <div class="grid-container" id="data-container">
+            <!-- Dynamic data rows/cards go here -->
+          </div>
+          
+          <!-- Classes Detail View (special layout) -->
+          <div class="classes-container hidden" id="classes-container">
+            <!-- Dynamic class tabs go here -->
+          </div>
+        </section>
+      </main>
+      
+      <!-- Item Detail Modal -->
+      <div class="modal hidden" id="detail-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+          <button class="modal-close" id="modal-close-btn">&times;</button>
+          <div class="modal-header">
+            <div class="modal-title-container">
+              <h2 id="modal-title">Tên Vật Phẩm</h2>
+              <span id="modal-id-badge" class="badge">ID: 0</span>
+            </div>
+          </div>
+          <div class="modal-body" id="modal-body-content">
+            <!-- Dynamic item details go here -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

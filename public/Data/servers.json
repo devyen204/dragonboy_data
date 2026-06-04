@@ -1,0 +1,20 @@
+[
+  {"id": "SV1", "name": "Server 1"},
+  {"id": "SV2", "name": "Server 2"},
+  {"id": "SV3", "name": "Server 3"},
+  {"id": "SV4", "name": "Server 4"},
+  {"id": "SV5", "name": "Server 5"},
+  {"id": "SV6", "name": "Server 6"},
+  {"id": "SV7", "name": "Server 7"},
+  {"id": "SV8910", "name": "Server 8, 9, 10"},
+  {"id": "SV11", "name": "Server 11"},
+  {"id": "SV12", "name": "Server 12"},
+  {"id": "SV13", "name": "Server 13"},
+  {"id": "SV14", "name": "Server 14"},
+  {"id": "SP1", "name": "Super 1"},
+  {"id": "SP2", "name": "Super 2"},
+  {"id": "SP3", "name": "Super 3"},
+  {"id": "WORLD", "name": "Universe 1"},
+  {"id": "INDO", "name": "Indonaga"},
+  {"id": "ILoveNRO", "name": "Tôi yêu Ngọc Rồng"}
+]
